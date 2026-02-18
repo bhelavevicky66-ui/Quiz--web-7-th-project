@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HOME PAGE -->
+    <div id="home" class="box">
+        <h1>Welcome to Quiz</h1>
+        <p class="subtitle">Test your knowledge with our interactive quiz!</p>
+        <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <!-- QUIZ PAGE -->
+    <div id="quiz" class="box" style="display:none;">
+        <h2 id="question"></h2>
+        <div id="feedback" class="feedback" style="display:none;"></div>
+        <button class="option" onclick="checkAnswer(0)"></button>
+        <button class="option" onclick="checkAnswer(1)"></button>
+        <button class="option" onclick="checkAnswer(2)"></button>
+        <button class="option" onclick="checkAnswer(3)"></button>
+    </div>
+
+    <!-- RESULT PAGE -->
+    <div id="result" class="box" style="display:none;">
+        <h1>Result</h1>
+        <p id="finalScore"></p>
+        <button onclick="retryQuiz()">Retry Quiz</button>
+        <button onclick="goHome()">Home Page</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
